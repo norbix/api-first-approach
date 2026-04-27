@@ -2,6 +2,16 @@
 
 Contract-first API design using JSON Schema — modeling, validation, and real-world examples for scalable systems.
 
+## 🧠 API-First Workflow
+
+```mermaid
+flowchart LR
+    A[Examples] --> B[Schema Generator]
+    B --> C[JSON Schema]
+    C --> D[Validator]
+    D --> E[Implementation]
+```
+
 ## 🧠 How It Works
 
 This project follows an API-first workflow:
