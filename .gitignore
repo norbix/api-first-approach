@@ -1,0 +1,110 @@
+# =========================
+# Python
+# =========================
+
+**pycache**/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# =========================
+# Virtual environments
+# =========================
+
+.venv/
+venv/
+env/
+ENV/
+
+# =========================
+# Poetry
+# =========================
+# Keep poetry.lock in most cases!
+# Uncomment below only if building a library
+# poetry.lock
+
+# =========================
+# Environment variables
+# =========================
+
+.env
+.env.*
+!.env.example
+
+# =========================
+# Logs & runtime files
+# =========================
+
+*.log
+*.out
+*.err
+*.pid
+
+# =========================
+# Coverage / testing
+# =========================
+
+.coverage
+.coverage.*
+htmlcov/
+.pytest_cache/
+.cache/
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+
+# =========================
+# Type checkers
+# =========================
+
+.mypy_cache/
+.pyre/
+.pytype/
+
+# =========================
+# Build / packaging
+# =========================
+
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# =========================
+# IDE / Editor
+# =========================
+
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+# OS files
+# =========================
+
+.DS_Store
+Thumbs.db
+
+# =========================
+# Jupyter Notebook
+# =========================
+
+.ipynb_checkpoints
+
+# =========================
+# Docker
+# =========================
+
+*.env.docker
+
+# =========================
+# Misc
+# =========================
+
+*.bak
+*.tmp

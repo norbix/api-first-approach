@@ -1,0 +1,16 @@
+{
+  "playerId": "a3f9c2b1-7d44-4b9c-9e2a-1c9b7c123456",
+  "firstName": "LeBron",
+  "lastName": "James",
+  "team": "LAL",
+  "position": "SF",
+  "jerseyNumber": 23,
+  "heightCm": 206,
+  "weightKg": 113,
+  "active": true,
+  "stats": {
+    "pointsPerGame": 27.1,
+    "reboundsPerGame": 7.5,
+    "assistsPerGame": 7.4
+  }
+}

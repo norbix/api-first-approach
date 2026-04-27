@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "contract-toolkit"
+version = "0.1.0"
+description = "Contract-first API design toolkit using JSON Schema (generation + validation)"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+    { name = "Norbert Jakubczak" }
+]
+license = { text = "MIT" }
+
+dependencies = [
+    "jsonschema>=4.0.0",
+    "genson>=1.2.2"
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "pytest-cov>=5.0.0",
+    "flake8>=7.0.0",
+    "black>=24.0.0"
+]
+
+[project.scripts]
+contract-toolkit = "contract_toolkit.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra -q"

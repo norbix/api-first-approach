@@ -1,0 +1,65 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "playerId": {
+      "type": "string"
+    },
+    "firstName": {
+      "type": "string"
+    },
+    "lastName": {
+      "type": "string"
+    },
+    "team": {
+      "type": "string"
+    },
+    "position": {
+      "type": "string"
+    },
+    "jerseyNumber": {
+      "type": "integer"
+    },
+    "heightCm": {
+      "type": "integer"
+    },
+    "weightKg": {
+      "type": "integer"
+    },
+    "active": {
+      "type": "boolean"
+    },
+    "stats": {
+      "type": "object",
+      "properties": {
+        "pointsPerGame": {
+          "type": "number"
+        },
+        "reboundsPerGame": {
+          "type": "number"
+        },
+        "assistsPerGame": {
+          "type": "number"
+        }
+      },
+      "required": [
+        "assistsPerGame",
+        "pointsPerGame",
+        "reboundsPerGame"
+      ]
+    }
+  },
+  "required": [
+    "active",
+    "firstName",
+    "heightCm",
+    "jerseyNumber",
+    "lastName",
+    "playerId",
+    "position",
+    "stats",
+    "team",
+    "weightKg"
+  ],
+  "additionalProperties": false
+}
